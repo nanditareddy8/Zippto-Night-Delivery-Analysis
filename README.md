@@ -8,7 +8,7 @@ India AI Open, Round 2, Data Analyst (Build). This repo analyses 16 weeks of Zip
 | 1-page CFO memo (M6) | [`report/CFO_Memo.pdf`](report/CFO_Memo.pdf) |
 | Answer table for the 12 questions, with queries (M3) | [`outputs/answers.md`](outputs/answers.md) · SQL in [`sql/03_questions.sql`](sql/03_questions.sql) |
 | Data-quality log (M1) | [`outputs/data_quality_log.md`](outputs/data_quality_log.md) · SQL in [`sql/02_data_quality.sql`](sql/02_data_quality.sql) |
-| Live dashboard (M5) | **https://nanditareddy8-zippto-night-delivery-ana-appstreamlit-app-3wlxbg.streamlit.app** (source in [`app/streamlit_app.py`](app/streamlit_app.py)) |
+| Live dashboard (M5) | **https://zippto-midnight-orders.streamlit.app** (source in [`app/streamlit_app.py`](app/streamlit_app.py)) |
 
 ## Headline
 
