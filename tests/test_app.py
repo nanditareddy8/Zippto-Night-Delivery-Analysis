@@ -32,7 +32,10 @@ check("app opens on the summary", not entry.exception and entry.title[0].value.s
 check("phone navigation has all 8 tabs", len(entry.get("page_link")) == 8, len(entry.get("page_link")))
 check("phone bar has one menu button and does not repeat the tab name", sum(h.body.count('id="menu"') for h in entry.get("html")) == 1 and not any('id="menu"' in h.body and "Summary" in h.body for h in entry.get("html")))
 for v in ("summary", "experiment", "forecast", "answers", "data"):
-    run(v, f"page {v}")
+    page_run = run(v, f"page {v}")[0]
+    if v == "experiment":
+        verdict = next((h.proto.body for h in page_run.get("html") if "Verdict:" in h.proto.body), "")
+        check("  the verdict matches Q12 and the week 16 result", all(w in verdict for w in ("14.9% more", "by 31%", "week 16", "about 0%")), verdict)
 
 _, m = run("explore", "explore: no filters")
 check("  orders since launch = 173,726", m["Orders"] == "173,726", m)

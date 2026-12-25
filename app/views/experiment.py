@@ -12,6 +12,8 @@ per_user = e.loc["Night CM per assigned user, before store cost"]
 conv = e.loc["Night conversion (% of assigned users with >=1 night order)"]
 page("Free delivery brought more orders, but the boost faded",
      f"Half of {rz['n_free_delivery'] + rz['n_control']:,} users got free night delivery. The rest paid ₹25.")
+last = table_file("exp_weekly_lift").iloc[-1]
+st.html(f"""<p style="margin:0;max-width:62ch;font-size:1.25rem;line-height:1.5"><strong style="color:{NIGHT}">Verdict: do not make night delivery free.</strong> It brought {itt.lift_pct:.1f}% more night orders but cut night margin per user by {abs(per_user.lift_pct):.0f}%, and by week {last.week:.0f} the boost was about {round(last.lift_pct) + 0:.0f}%.</p>""")
 
 whole = e.loc["Total CM per assigned user, day + night, before store cost"]
 c = st.columns(4)
