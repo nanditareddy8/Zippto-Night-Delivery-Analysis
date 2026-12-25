@@ -1,0 +1,9 @@
+mistake,answer,correct,wrong
+Leave UTC times as they are,Q3 night share of orders,16.89%,13.73%
+Leave UTC times as they are,Q6 margin per night order,-₹21.52,-₹34.19
+Sort refunds by their own time,Q9 night refund rate,2.72%,3.71%
+Leave city names as they are,Q2 Bengaluru net GMV,₹3.21 Cr,₹2.24 Cr
+Ignore the refund rows,Q2 Bengaluru net GMV,₹3.21 Cr,₹3.28 Cr
+Count cancelled orders,Q1 delivered orders,"316,981","325,642"
+Keep duplicate rows,Q1 delivered orders,"316,981","320,442"
+Keep test orders,Q1 delivered orders,"316,981","317,851"

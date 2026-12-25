@@ -1,0 +1,7 @@
+step,rows
+raw rows,340249
+after de-duplication,336547
+after dropping test orders,335647
+  of which DELIVERED,316981
+  of which REFUNDED rows,10005
+  of which CANCELLED,8661

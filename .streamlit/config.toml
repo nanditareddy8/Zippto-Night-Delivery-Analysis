@@ -1,0 +1,18 @@
+[theme]
+base = "dark"
+primaryColor = "#ffb02e"
+backgroundColor = "#0c0e1b"
+secondaryBackgroundColor = "#171a2d"
+textColor = "#ffffff"
+borderColor = "#35384b"
+linkColor = "#ffb02e"
+baseRadius = "4px"
+font = "Roboto:https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;600&display=swap, sans-serif"
+baseFontWeight = 300
+headingFont = "'Playpen Sans':https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@500;600&display=swap, sans-serif"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

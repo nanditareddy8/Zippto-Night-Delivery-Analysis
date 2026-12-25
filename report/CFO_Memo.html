@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset='utf-8'><title>CFO_Memo</title><style>
+@import url('https://fonts.googleapis.com/css2?family=Playpen+Sans:wght@600&family=Roboto:ital,wght@0,300;0,400;0,500;0,600;1,400&display=block');
+@page { size: A4; margin: 12mm 14mm; }
+* { print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+body { font-family: Roboto, 'Segoe UI', Arial, sans-serif; color: #0c0e1b; font-size: 10pt; line-height: 1.42; margin: 0; }
+.band { background: #0c0e1b; color: #c6cdec; border-radius: 2.5mm; padding: 3mm 6mm; margin-bottom: 4mm; display: flex; align-items: center; gap: 6mm; border-bottom: 1mm solid #ffb02e; }
+.band img { height: 15mm; width: auto; margin: 0; } .band span { border-left: 1px solid #35384b; padding-left: 6mm; font-weight: 300; font-size: 11.5pt; line-height: 1.35; }
+h1, h2, h3 { font-family: 'Playpen Sans', 'Segoe UI', Arial, sans-serif; font-weight: 600; line-height: 1.25; break-after: avoid; }
+h1 { font-size: 18pt; margin: 0 0 1.5mm; } h2 { font-size: 13.5pt; margin: 7mm 0 2mm; border-bottom: 2px solid #ffb02e; padding-bottom: 1mm; }
+h3 { font-size: 10.5pt; margin: 3.5mm 0 1mm; } p { margin: 1.2mm 0; } ul { margin: 1mm 0; padding-left: 5mm; } li { margin: 0.6mm 0; } b { font-weight: 600; }
+.sub { color: #50566f; font-size: 9.5pt; margin-bottom: 3mm; }
+table { border-collapse: collapse; width: 100%; margin: 2mm 0 3mm; font-size: 8.6pt; page-break-inside: avoid; }
+th { background: #0c0e1b; color: #fff; font-weight: 500; } th, td { padding: 1.2mm 1.6mm; text-align: center; } td { border-bottom: 1px solid #d5d8e4; font-variant-numeric: tabular-nums; }
+th:first-child, td:first-child, .text th, .text td { text-align: left; }
+pre { background: #f4f5fa; border: 1px solid #dfe2ee; border-radius: 1mm; padding: 2mm; font-size: 7.6pt; white-space: pre-wrap; margin: 1mm 0 3mm; page-break-inside: avoid; }
+img { width: 100%; margin: 1mm 0 2mm; page-break-inside: avoid; } .pair { display: flex; gap: 4mm; align-items: center; break-inside: avoid; } .half { flex: 1; min-width: 0; }
+.box { border-left: 4px solid #5f6db0; background: #f1f3fb; padding: 2.5mm 3.5mm; margin: 2.5mm 0; page-break-inside: avoid; }
+.warn { border-left-color: #ffb02e; background: #fff5e2; }
+.pb { page-break-before: always; } .def { color: #50566f; font-size: 7.8pt; width: 36%; } .small { font-size: 8.5pt; color: #50566f; }
+.kpis { display: flex; gap: 3mm; margin: 2mm 0 3mm; } .kpi { flex: 1; border: 1px solid #d5d8e4; border-radius: 1.5mm; padding: 1.6mm 3mm; }
+.kpi b { display: block; font-size: 15pt; font-weight: 400; line-height: 1.3; } .kpi.n b { color: #b46900; } .kpi span { font-size: 8pt; color: #50566f; display: block; line-height: 1.3; }
+</style></head><body><div class="band"><img src="../app/assets/logo.svg" alt="Zippto Night Owl"><span>Internal Analytics &amp;<br>Delivery Experiment Dashboard</span></div>
+<h1>CFO memo: Night Owl (00:00-04:00) delivery</h1>
+<div class="sub">To: CFO, Head of Growth &nbsp;·&nbsp; Re: 8 weeks of night delivery in 4 cities and the free-delivery test &nbsp;·&nbsp; Data: 316,981 cleaned delivered orders, 3 Aug - 22 Nov 2026</div>
+
+<div class="box warn"><b>Decision: stop free night delivery, and run nights from 10 stores instead of 16.</b>
+Charge the ₹25 night fee everywhere. Keep 3 night stores each in Bengaluru and Mumbai, and 2 each in Gurugram and Hyderabad. If 90% of orders stay, a ₹6.3 lakh loss becomes a <b>₹2.4 lakh gain</b> over 8 weeks, before refunds.
+<b>After 4 weeks, close nights in any city that averages fewer than 38 orders per store each night.</b></div>
+
+<table class="text"><thead><tr><th>City</th><th>Margin per night order now</th><th>Night stores</th><th>Orders per store each night</th><th>8 weeks: fee, 4 stores</th><th>8 weeks: the plan</th><th>Orders that must stay</th></tr></thead><tbody><tr><td>Bengaluru</td><td>-₹1.8</td><td>4 to 3</td><td>43 to 51</td><td>₹0.8 lakh</td><td>₹1.5 lakh</td><td>65%</td></tr><tr><td>Mumbai</td><td>-₹9.4</td><td>4 to 3</td><td>37 to 44</td><td>-₹0.06 lakh</td><td>₹0.7 lakh</td><td>76%</td></tr><tr><td>Hyderabad</td><td>-₹52.1</td><td>4 to 2</td><td>21 to 39</td><td>-₹2.1 lakh</td><td>₹0.2 lakh</td><td>85%</td></tr><tr><td>Gurugram</td><td>-₹50.7</td><td>4 to 2</td><td>21 to 38</td><td>-₹2.3 lakh</td><td>₹0.02 lakh</td><td>89%</td></tr></tbody></table>
+
+<h3>Evidence 1: Nights lose money because too many stores share too few orders.</h3>
+<p>A night order loses <b>₹21.5</b>. A day order makes ₹97.2. Before store cost a night order still makes ₹48.7, but the open store costs ₹70.2 per order.
+Customers are not tied to one store: 75% of repeat night orders come from a different store than the last one, and arrive just as fast. So fewer stores should keep most orders.</p>
+
+<h3>Evidence 2: Free delivery buys orders at a loss, and the lift faded.</h3>
+<p>Free delivery raised night orders per user by <b>14.9%</b> (95% CI 10% to 20%), with no clear increase in night customers.
+The lift fell from <b>37% in week 9 to 0% in week 16</b>. Counting day orders too, each user given free delivery brought in ₹7.5 less margin (95% CI ₹1.2 to ₹13.8).</p>
+
+<h3>Evidence 3: Growth is partly right about the habit, but it is small and not growing.</h3>
+<p>About a third of the first week's night customers order at night in any later week. But only 7% of all users do, that share is flat, and night customers did not start ordering more by day.</p>
+
+<h3>Why not simply close nights?</h3>
+<p>Closing gives ₹0. The plan beats that if at least 76% of night orders stay. Charging the fee but keeping all 16 stores would still lose ₹3.7 lakh.</p>
+
+<h3>Risks</h3>
+<ul>
+<li><b>Orders may not move.</b> If nobody switches from a closed store, the plan loses ₹1.7 lakh. That is still a smaller loss than today's, and the 4-week check would catch it. Gurugram is the closest call: at 90% it only just breaks even.</li>
+<li><b>Refunds are not in the cost sheet.</b> The gain shrinks to ₹1.7 lakh if refunded goods come back. If all are written off, the plan loses ₹0.8 lakh and closing would be better. Finance should confirm which is true.</li>
+<li><b>Costs are planned, not billed.</b> The gain is gone if riders cost ₹68, not ₹58, or goods margin is 20%, not 22%.</li>
+<li><b>The test is short.</b> It covers 8 weeks and one season, and both groups shared riders and stores.</li>
+</ul>
+</body></html>
