@@ -2,7 +2,7 @@
 import pandas as pd
 import streamlit as st
 
-from ui import DAY, OUT, NIGHT, note, page, rows, table, table_file
+from ui import DAY, NIGHT, note, page, rows, table, table_file
 
 fun, sp = table_file("dq_funnel"), table_file("dq_city_spellings")
 flip, trap = table_file("dq_utc_night_misclassification").iloc[0], table_file("dq_refund_timestamp_trap").iloc[0]
@@ -27,7 +27,3 @@ st.header("What each mistake would have cost", anchor=False)
 w = table_file("dq_if_not_fixed")
 table(w.set_axis(["Mistake", "Answer that breaks", "Correct", "It would say"], axis=1))
 note("One mistake at a time, with everything else cleaned properly.")
-with st.expander("All 13 city spellings"):
-    table(sp.rename(columns={"city_raw": "In the raw file", "city_clean": "Changed to", "rows": "Rows"}))
-with st.expander("Every check, with its query"):
-    st.markdown((OUT / "data_quality_log.md").read_text(encoding="utf-8"))
